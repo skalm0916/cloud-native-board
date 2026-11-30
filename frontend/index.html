@@ -1,6 +1,123 @@
-<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cloudboard</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body>
-<header class="header"><button class="icon-button" id="side-toggle" aria-label="사이드바 접기" aria-expanded="true" aria-controls="sidebar"></button><div class="brand"><div class="logo" id="brand-logo"></div>Cloudboard</div><div class="header-right"><span class="version">v1.0.0</span><span class="avatar" title="Guest">G</span></div></header>
-<div class="shell"><aside id="sidebar"><div class="side-inner"><div class="workspace"><div class="workspace-icon" id="workspace-icon"></div><div><strong>Cloud Native</strong><small>Project workspace</small></div></div><div class="side-label">WORKSPACE</div><button class="nav active" data-page="home"><span class="nav-icon"></span>홈</button><button class="nav" data-page="posts"><span class="nav-icon"></span>전체 게시글<span class="nav-count" id="nav-count"></span></button><button class="nav" data-page="write"><span class="nav-icon"></span>글쓰기</button><div class="side-divider"></div><div class="side-label">RESOURCES</div><button class="nav" data-page="about"><span class="nav-icon"></span>서비스 정보</button><div class="side-bottom">CLOUD NATIVE PROJECT<br>2026 / Fall semester</div></div></aside><main id="main-content"></main></div>
-<dialog id="delete-dialog"><div class="modal-icon" id="modal-icon"></div><h2>게시글을 삭제할까요?</h2><p id="delete-title"></p><p>이 작업은 되돌릴 수 없습니다. 삭제된 게시글은 영구적으로 제거됩니다.</p><p id="delete-error" class="error" role="alert"></p><div class="button-group"><button class="secondary" id="cancel-delete">취소</button><button class="danger" id="confirm-delete">게시글 삭제</button></div></dialog><div id="toast" class="toast" role="status" hidden></div>
-</body></html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cloudboard</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <button
+      class="icon-button"
+      id="side-toggle"
+      aria-label="사이드바 접기"
+      aria-expanded="true"
+      aria-controls="sidebar">
+    </button>
+
+    <div class="brand">
+      <div class="logo" id="brand-logo"></div>
+      Cloudboard
+    </div>
+
+    <div class="header-right">
+      <span class="version">v1.0.1</span>
+      <span class="avatar" title="Guest">G</span>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="shell">
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="side-inner">
+
+        <!-- Workspace Information -->
+        <div class="workspace">
+          <div class="workspace-icon" id="workspace-icon"></div>
+
+          <div>
+            <strong>Cloud Native</strong>
+            <small>Project workspace</small>
+          </div>
+        </div>
+
+        <!-- Workspace Navigation -->
+        <div class="side-label">WORKSPACE</div>
+
+        <button class="nav active" data-page="home">
+          <span class="nav-icon"></span>홈
+        </button>
+
+        <button class="nav" data-page="posts">
+          <span class="nav-icon"></span>전체 게시글<span class="nav-count" id="nav-count"></span>
+        </button>
+
+        <button class="nav" data-page="write">
+          <span class="nav-icon"></span>글쓰기
+        </button>
+
+        <div class="side-divider"></div>
+
+        <!-- Resources Navigation -->
+        <div class="side-label">RESOURCES</div>
+
+        <button class="nav" data-page="about">
+          <span class="nav-icon"></span>서비스 정보
+        </button>
+
+        <!-- Sidebar Footer -->
+        <div class="side-bottom">
+          CLOUD NATIVE PROJECT<br>
+          2026 / Fall semester
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content"></main>
+
+  </div>
+
+  <!-- Delete Confirmation Dialog -->
+  <dialog id="delete-dialog">
+
+    <div class="modal-icon" id="modal-icon"></div>
+
+    <h2>게시글을 삭제할까요?</h2>
+
+    <p id="delete-title"></p>
+
+    <p>
+      이 작업은 되돌릴 수 없습니다.
+      삭제된 게시글은 영구적으로 제거됩니다.
+    </p>
+
+    <p id="delete-error" class="error" role="alert"></p>
+
+    <div class="button-group">
+      <button class="secondary" id="cancel-delete">
+        취소
+      </button>
+
+      <button class="danger" id="confirm-delete">
+        게시글 삭제
+      </button>
+    </div>
+
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" hidden></div>
+
+</body>
+</html>
