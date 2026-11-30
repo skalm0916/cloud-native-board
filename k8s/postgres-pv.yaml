@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: cloudboard-postgres-pv
+  annotations:
+    argocd.argoproj.io/sync-options: Prune=false,Delete=false
+spec:
+  capacity:
+    storage: 2Gi
+
+  accessModes:
+    - ReadWriteOnce
+
+  persistentVolumeReclaimPolicy: Retain
+
+  storageClassName: ""
+
+  mountOptions:
+    - hard
+    - nfsvers=4
+
+  claimRef:
+    namespace: board
+    name: data-postgres-0
+
+  nfs:
+    server: 10.0.2.5
+    path: /srv/nfs/cloudboard/postgres
