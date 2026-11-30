@@ -11,7 +11,7 @@ resources:
 images:
   - name: board-frontend
     newName: docker.io/skalm7/board-frontend
-    newTag: 2fac0a0cf92439872d6df98ac6b234b0c5705fc8
+    newTag: 58efc5b9d1e6e452df0b666073a76bfa0c9f11f7
   - name: board-backend
     newName: docker.io/skalm7/board-backend
-    newTag: 2fac0a0cf92439872d6df98ac6b234b0c5705fc8
+    newTag: 58efc5b9d1e6e452df0b666073a76bfa0c9f11f7
