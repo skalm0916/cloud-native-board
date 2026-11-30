@@ -10,8 +10,8 @@ resources:
   - ingress.yaml
 images:
   - name: board-frontend
-    newName: docker.io/YOUR_DOCKERHUB_USER/board-frontend
-    newTag: initial
+    newName: docker.io/skalm7/board-frontend
+    newTag: 9338efb83bad830c6d9d4bb4fe3e05fe0fd09107
   - name: board-backend
-    newName: docker.io/YOUR_DOCKERHUB_USER/board-backend
-    newTag: initial
+    newName: docker.io/skalm7/board-backend
+    newTag: 9338efb83bad830c6d9d4bb4fe3e05fe0fd09107
